@@ -1,7 +1,7 @@
 {
   "id": "background_demo",
   "name": "Background Demo",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Example extension: a panel with a colored background.",
   "engines": {
     "metaConfiguratorApi": "^0.1.0",
