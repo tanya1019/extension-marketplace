@@ -1,0 +1,20 @@
+{
+  "name": "extension-marketplace",
+  "private": true,
+  "type": "module",
+  "description": "Published versions of MetaConfigurator extensions",
+  "engines": {
+    "node": ">=20.12"
+  },
+  "scripts": {
+    "build": "node scripts/buildSite.mjs",
+    "check": "node scripts/checkPullRequest.mjs",
+    "serve": "node scripts/serve.mjs",
+    "test": "node --test test/marketplace.test.mjs"
+  },
+  "dependencies": {
+    "ajv": "^8.17.1",
+    "es-module-lexer": "^1.7.0",
+    "semver": "^7.7.4"
+  }
+}
